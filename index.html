@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Ali Ahmed | Full Stack Developer</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <span>Ali.dev</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-secondary" id="loginBtn">Login</button>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div class="hero-bg-accent"></div>
+            <div class="hero-content">
+                <div class="hero-badge">Available for Work</div>
+                <h2 class="hero-subtitle">Hey, I'm</h2>
+                <h1 class="hero-title">Ali <span>Ahmed</span></h1>
+                <p class="hero-description">
+                    Full Beginner Developer with a passion for creating innovative and user-friendly web applications
+                    I transform complex problems into elegant, human-centric solutions.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary">Hire Me <i class="fas fa-arrow-right"></i></button>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-box">
+                    <img src="https://i.pinimg.com/736x/a7/52/83/a75283434cbcfee96650f90b5fb52285.jpg" alt="Ali Ahmed">
+                </div>
+                <div class="experience-card">
+                    <span class="exp-number">1+</span>
+                    <span class="exp-text">Years Of Experience</span>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <div class="contact-box">
+                    <div class="contact-content">
+                        <h2 class="section-title">Get In <span>Touch</span></h2>
+                        <p>Have a project in mind? Let's build something amazing together.</p>
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <input type="text" placeholder="Subject" required>
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                            <button type="submit" class="btn btn-primary">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                    <div class="contact-visual">
+                        <div class="visual-circle"></div>
+                        <i class="fas fa-comments"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Welcome <span>Back</span></h2>
+                    <p>Enter your details to access your account.</p>
+                </div>
+                <form class="modal-form">
+                    <div class="form-input">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-input">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <div class="form-options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full">Sign In</button>
+                    <p class="modal-footer">Don't have an account? <a href="#">Sign Up</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
